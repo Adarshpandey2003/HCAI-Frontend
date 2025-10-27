@@ -42,9 +42,9 @@ const team = [
     ],
   },
   {
-  name: 'Arpith Kagalkar, Backend Eng',
+  name: 'Anant Sharma, Back Eng',
   tags: ['Python', 'PostgreSQL'],
-  img: arpithPic,
+  img: anantPic,
   description: [
     'Arpith specializes in building scalable, secure backend systems and APIs.',
     'He’s developed automation tools, microservices, and data pipelines using Python and SQL.',
