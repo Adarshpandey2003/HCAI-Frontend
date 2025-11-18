@@ -1,4 +1,4 @@
-# Disease Predictor Frontend
+# Disease Predictor Frontend Project
 
 React + Tailwind frontend for disease prediction wizard.
 
