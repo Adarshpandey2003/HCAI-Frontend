@@ -41,7 +41,7 @@ export default function OurVision() {
             aria-label="Scroll to Our Mission"
             className="p-3 bg-violet-300 rounded-full hover:bg-violet-700 transition"
           >
-            <ChevronDownIcon className="w-6 h-6 text-white-800 animate-bounce" />
+            <ChevronDownIcon className="w-6 h-6 text-white animate-bounce" />
           </button>
         </div>
       </section>
